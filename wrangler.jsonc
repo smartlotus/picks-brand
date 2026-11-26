@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "picks",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-25",
+  "observability": {
+    "enabled": true
+  },
+  "routes": [
+    {
+      "pattern": "picks.ccwu.cc",
+      "custom_domain": true
+    }
+  ]
+}

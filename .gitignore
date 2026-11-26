@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+dist/
+dist-products/
+.wrangler/
+.env
+.env.*
+!.env.example
+.dev.vars*
+!.dev.vars.example
+*.log
+__pycache__/
+*.pyc
